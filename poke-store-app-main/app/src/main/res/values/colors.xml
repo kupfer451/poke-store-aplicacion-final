@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="poke_sky">#70d6ff</color>
+    <color name="poke_sky_light">#a8e6ff</color>
+    <color name="poke_pink">#ff70a6</color>
+    <color name="poke_pink_light">#ffa8c9</color>
+    <color name="poke_coral">#ff9770</color>
+    <color name="poke_yellow">#ffd670</color>
+    <color name="poke_lime">#e9ff70</color>
+
+    <color name="poke_dark">#2d3436</color>
+    <color name="poke_gray">#636e72</color>
+    <color name="poke_light_gray">#b2bec3</color>
+    <color name="poke_bg">#fffef5</color>
+
+    <!-- Legacy mappings updated -->
+    <color name="poke_blue">#70d6ff</color>
+    <color name="poke_light_blue">#a8e6ff</color>
+    <color name="poke_button_text">#2d3436</color> <!-- Buttons have dark text in web -->
+    <color name="home_background">#fffef5</color>
+    <color name="dark_grey">#2d3436</color>
+    <color name="price_color">#2d3436</color>
+    <color name="success_green">#e9ff70</color> <!-- Lime -->
+    <color name="error_red">#ff70a6</color> <!-- Pink -->
+</resources>
